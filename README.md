@@ -1,12 +1,12 @@
 # 📊 SQL/Database Analytics: Customer Churn Analysis
 
 ## 👋 About Me
-Hi, I'm Suraj Singh, a B.Tech graduate aspiring Data Science Engineer.
+Hi, I'm Suraj Singh,B.Tech graduate (2026) Aspiring Data Analyst.
 
 
 ## 📌 Project Overview
 
-- The data chuen_analysis on kaggle
+- The data churn_analysis on kaggle
 - Link of File : https://www.kaggle.com/datasets/surajsingh83/churn-csv
   
 This project focuses on analyzing customer churn using SQL to extract, transform, and analyze customer behavior data. The goal is to identify,churn,patterns,calculate key business metrics, and generate actionable insights for business decision-making.
