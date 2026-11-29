@@ -1,7 +1,7 @@
 # 📊 SQL/Database Analytics: Customer Churn Analysis
 
 ## 👋 About Me
-Hi, I'm Suraj Singh,B.Tech graduate (2026) Aspiring Data Analyst.
+Hi, I'm Suraj Singh, B.Tech graduate (2026) Aspiring Data Analyst.
 
 
 ## 📌 Project Overview
